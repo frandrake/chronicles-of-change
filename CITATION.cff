@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you cite this archive, please cite the individual issue (title, date and francescofederico.com URL) and the author."
+title: "Chronicles of Change: the complete newsletter archive"
+type: dataset
+authors:
+  - family-names: Federico
+    given-names: Francesco
+license: CC-BY-4.0
+url: "https://www.francescofederico.com/newsletter"
+repository-code: "https://github.com/frandrake/chronicles-of-change"
+keywords:
+  - generative AI
+  - agentic AI
+  - enterprise marketing
+  - marketing transformation
+  - newsletter
