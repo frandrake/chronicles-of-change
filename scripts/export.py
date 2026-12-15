@@ -15,6 +15,7 @@ commit only happens when an issue really was added, edited or removed.
 from __future__ import annotations
 
 import argparse
+import os
 import json
 import re
 import shutil
@@ -279,7 +280,7 @@ def write(path: Path, text: str, changed: list[str]) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--source", type=Path, default=DEFAULT_SOURCE)
+    ap.add_argument("--source", type=Path, default=Path(os.environ.get("COC_SOURCE", DEFAULT_SOURCE)))
     args = ap.parse_args()
 
     issues = load_issues(args.source)
