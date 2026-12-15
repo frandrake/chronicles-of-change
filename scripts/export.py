@@ -15,6 +15,7 @@ commit only happens when an issue really was added, edited or removed.
 from __future__ import annotations
 
 import argparse
+import html
 import os
 import json
 import re
@@ -131,7 +132,7 @@ def load_issues(source: Path) -> list[Issue]:
             Issue(
                 slug=fm["slug"],
                 title=str(fm["title"]).strip(),
-                description=str(fm.get("description") or "").strip(),
+                description=html.unescape(str(fm.get("description") or "")).strip(),
                 day=to_date(fm["pubDate"]),
                 date_source=fm.get("pubDateSource") or "substack",
                 substack_url=fm["canonicalUrl"],

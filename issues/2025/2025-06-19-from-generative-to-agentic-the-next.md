@@ -1,6 +1,6 @@
 ---
 title: 'From Generative to Agentic: The Next Chapter in AI Evolution'
-description: Last week at The AI Summit in London, I had the privilege of joining a panel discussion on enterprise adoption of agentic AI. This week I share a few thoughts from that conversation and the Q&amp;A that followed. Focus…
+description: Last week at The AI Summit in London, I had the privilege of joining a panel discussion on enterprise adoption of agentic AI. This week I share a few thoughts from that conversation and the Q&A that followed. Focus…
 date: '2025-06-19'
 date_source: linkedin
 author: Francesco Federico
@@ -14,7 +14,7 @@ licence: CC-BY-4.0
 
 # From Generative to Agentic: The Next Chapter in AI Evolution
 
-*Last week at The AI Summit in London, I had the privilege of joining a panel discussion on enterprise adoption of agentic AI. This week I share a few thoughts from that conversation and the Q&amp;A that followed. Focus…*
+*Last week at The AI Summit in London, I had the privilege of joining a panel discussion on enterprise adoption of agentic AI. This week I share a few thoughts from that conversation and the Q&A that followed. Focus…*
 
 By Francesco Federico · Chronicles of Change · 2025-06-19 · [Read on francescofederico.com](https://www.francescofederico.com/newsletter/from-generative-to-agentic-the-next)
 
