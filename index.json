@@ -2,8 +2,19 @@
   "publication": "Chronicles of Change",
   "author": "Francesco Federico",
   "licence": "CC-BY-4.0",
-  "count": 156,
+  "count": 157,
   "issues": [
+    {
+      "title": "The AI is in the ad, just not on the label",
+      "description": "This Christmas, brands use AI throughout production and keep it out of what consumers see, which leaves CMOs with one question to settle, namely who decides what to disclose.",
+      "date": "2026-12-16",
+      "date_source": "substack",
+      "slug": "the-ai-is-in-the-ad-just-not-on-the",
+      "path": "issues/2026/2026-12-16-the-ai-is-in-the-ad-just-not-on-the.md",
+      "url": "https://www.francescofederico.com/newsletter/the-ai-is-in-the-ad-just-not-on-the",
+      "substack_url": "https://chroniclesofchange.substack.com/p/the-ai-is-in-the-ad-just-not-on-the",
+      "word_count": 948
+    },
     {
       "title": "What I Got Right About 2026, and What Waited",
       "description": "The calls that came true were the ones people could act on themselves. The ones that stalled waited for regulators and operating models to move first.",
