@@ -1,6 +1,6 @@
 # Chronicles of Change: the complete archive
 
-Every published issue of *Chronicles of Change*, the newsletter by Francesco Federico on generative AI, agentic AI and enterprise marketing transformation, as clean Markdown. 157 issues, 2023-05-12 to 2026-12-16.
+Every published issue of *Chronicles of Change*, the newsletter by Francesco Federico on generative AI, agentic AI and enterprise marketing transformation, as clean Markdown. 158 issues, 2023-05-12 to 2026-12-23.
 
 - Read online: <https://www.francescofederico.com/newsletter>
 - Subscribe: <https://chroniclesofchange.substack.com>
@@ -17,6 +17,7 @@ Text © Francesco Federico, licensed under [CC BY 4.0](LICENSE). Please cite the
 
 ### 2026
 
+- 2026-12-23 · [First-party websites will never be the same](issues/2026/2026-12-23-first-party-websites-will-never-be.md) — Agents that use the human interface on the customer’s behalf are changing the notion of journey, and for a while marketers will have to serve both journeys, the traditional one and the emerging one.
 - 2026-12-16 · [The AI is in the ad, just not on the label](issues/2026/2026-12-16-the-ai-is-in-the-ad-just-not-on-the.md) — This Christmas, brands use AI throughout production and keep it out of what consumers see, which leaves CMOs with one question to settle, namely who decides what to disclose.
 - 2026-12-09 · [What I Got Right About 2026, and What Waited](issues/2026/2026-12-09-what-i-got-right-about-2026-and-what.md) — The calls that came true were the ones people could act on themselves. The ones that stalled waited for regulators and operating models to move first.
 - 2026-11-18 · [When Your Customer Sends an Agent](issues/2026/2026-11-18-when-your-customer-sends-an-agent.md) — The holiday test for marketers: keep earning human preference, welcome authorised agents, and prove the orders are new.

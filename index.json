@@ -2,8 +2,19 @@
   "publication": "Chronicles of Change",
   "author": "Francesco Federico",
   "licence": "CC-BY-4.0",
-  "count": 157,
+  "count": 158,
   "issues": [
+    {
+      "title": "First-party websites will never be the same",
+      "description": "Agents that use the human interface on the customer’s behalf are changing the notion of journey, and for a while marketers will have to serve both journeys, the traditional one and the emerging one.",
+      "date": "2026-12-23",
+      "date_source": "substack",
+      "slug": "first-party-websites-will-never-be",
+      "path": "issues/2026/2026-12-23-first-party-websites-will-never-be.md",
+      "url": "https://www.francescofederico.com/newsletter/first-party-websites-will-never-be",
+      "substack_url": "https://chroniclesofchange.substack.com/p/first-party-websites-will-never-be",
+      "word_count": 1038
+    },
     {
       "title": "The AI is in the ad, just not on the label",
       "description": "This Christmas, brands use AI throughout production and keep it out of what consumers see, which leaves CMOs with one question to settle, namely who decides what to disclose.",

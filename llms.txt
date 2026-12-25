@@ -1,11 +1,12 @@
 # Chronicles of Change
 
-> The complete archive of Chronicles of Change, Francesco Federico's newsletter on generative and agentic AI in enterprise marketing, as Markdown (157 issues, 2023-05-12 to 2026-12-16). Licensed CC BY 4.0.
+> The complete archive of Chronicles of Change, Francesco Federico's newsletter on generative and agentic AI in enterprise marketing, as Markdown (158 issues, 2023-05-12 to 2026-12-23). Licensed CC BY 4.0.
 
 Canonical pages live at https://www.francescofederico.com/newsletter. Full text of every issue: https://github.com/frandrake/chronicles-of-change/blob/main/llms-full.txt
 
 ## Issues
 
+- [First-party websites will never be the same](https://github.com/frandrake/chronicles-of-change/blob/main/issues/2026/2026-12-23-first-party-websites-will-never-be.md) (2026-12-23): Agents that use the human interface on the customer’s behalf are changing the notion of journey, and for a while marketers will have to serve both journeys, the traditional one and the emerging one.
 - [The AI is in the ad, just not on the label](https://github.com/frandrake/chronicles-of-change/blob/main/issues/2026/2026-12-16-the-ai-is-in-the-ad-just-not-on-the.md) (2026-12-16): This Christmas, brands use AI throughout production and keep it out of what consumers see, which leaves CMOs with one question to settle, namely who decides what to disclose.
 - [What I Got Right About 2026, and What Waited](https://github.com/frandrake/chronicles-of-change/blob/main/issues/2026/2026-12-09-what-i-got-right-about-2026-and-what.md) (2026-12-09): The calls that came true were the ones people could act on themselves. The ones that stalled waited for regulators and operating models to move first.
 - [When Your Customer Sends an Agent](https://github.com/frandrake/chronicles-of-change/blob/main/issues/2026/2026-11-18-when-your-customer-sends-an-agent.md) (2026-11-18): The holiday test for marketers: keep earning human preference, welcome authorised agents, and prove the orders are new.
